@@ -1,0 +1,470 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    
+    background-color: rgb(12, 162, 172);
+    padding: 30px;
+    height: 100vh;
+    transition: transform 0.3s ease-in;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+}
+
+.sidebar nav ul {
+    list-style: none;
+}
+
+.sidebar nav ul li {
+    font-size: 18px;
+    padding: 15px 0;
+    cursor: pointer;
+}
+.sidebar nav ul li a{
+    text-decoration: none;
+    color: black;
+    
+
+}
+
+/* Main Content */
+.main {
+    flex: 1;
+    /* background-color: aqua; */
+    padding: 40px;
+}
+
+/* Info Container */
+.infocontainer {
+    /* background-color: rgb(151, 165, 47); */
+    height: 58vh;
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Text Section */
+.devinfo {
+    width: 55%;
+    font-family: 'source Code Pro', monospace;
+}
+.hello{
+    font-size: 65px;
+    
+
+}
+.name{
+    font-size: 50px;
+    font-weight: bold;
+    font-family: 'fira sans', sans-serif;
+
+}
+.about{
+    font-size: 20px;
+
+}
+.moreabout{
+    font-size: 22px;
+    margin-top: 23px;
+     font-family: 'fira sans', sans-serif;
+}
+.buttons{
+    margin-top: 34px;
+}
+.buttons button{
+    padding: 9px 14px;
+    border-radius: 22px;
+    color: white;
+    background-color: rgb(11, 198, 198);
+    font-weight: bold;
+    font-size: 21px;
+    margin: 0 3px;
+    cursor: pointer;
+    
+
+}
+.buttons button:hover{
+     background-color: white;
+     color: rgb(177, 183, 59);
+}
+
+.devinfo h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.devinfo h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.devinfo p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Image Section */
+.devpic {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.devpic img {
+    height: 58vh;
+    max-width: 100%;
+    object-fit: contain;
+}
+.contactfrom{
+    
+    padding: 0 34px;
+    padding-top: 144px ;
+    font-family: 'fira sans', sans-serif;
+}
+.contactfrom h1{
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+.contactfrom div{
+    padding: 10px 0;
+
+}
+/* .contactfrom div{
+    padding: 3px;
+    width: 16vw;
+    border-radius: 5px;
+    margin: 6px 0;
+
+} */
+
+/* #emailHelp{
+    font-size: 8px;
+    color: midnightblue;
+    margin: 0 5px;
+
+} */
+ /* Center form inside main */
+/* Page background */
+/* Page background */
+body {
+    background-color:rgb(35, 232, 222);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Form Box */
+.contactform {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+.contactform h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Form spacing */
+.form-group {
+    margin-bottom: 18px;
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+/* Inputs, select, textarea */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 90%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+/* Focus animation */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #00796b;
+    box-shadow: 0 0 0 3px rgba(0,121,107,0.15);
+}
+
+/* Checkbox */
+.form-group.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Animated Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #00796b, #26a69a);
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s;
+}
+
+/* Hover animation */
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #00695c, #00897b);
+}
+
+/* Click animation */
+.submit-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/* Blog Section */
+.blog {
+    padding: 40px;
+}
+
+/* Blog Title */
+.blog-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+/* Blog Grid */
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Blog Card */
+.blog-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Blog Date */
+.blog-date {
+    display: block;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* Blog Text */
+.blog-card p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+/* Read More Button */
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #00796b;
+    font-weight: 500;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+
+h1{
+    font-family: 'fira sans', sans-serif;
+    margin: 23px;
+
+}
+p{
+     font-family: 'Poppins', sans-serif;
+}
+.About h2{
+    font-family: 'fira sans', sans-serif;
+    margin: 12px;
+}
+.About p{
+     font-family: 'Poppins', sans-serif;
+      margin: 12px;
+}
+/* .skillcontainer{
+    padding: 12px;
+    margin-bottom: 18px;
+}
+.skillitem{
+    display: flex;
+}
+.skill{
+    width: 256px;
+    height: 6px;
+    background-color: rgb(204, 228, 44);
+} */
+ .skillcontainer {
+    padding: 12px;
+}
+
+/* Each skill row */
+.skillitem {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 15px;
+}
+
+/* Skill text */
+.skillitem span {
+    width: 120px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Skill bar background */
+.skill {
+    flex: 1;
+    height: 8px;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Skill fill */
+.skill-level {
+    height: 100%;
+    background-color: rgb(204, 228, 44);
+    border-radius: 20px;
+    animation: fillBar 2s ease;
+}
+
+/* Individual skill levels */
+.skill-level.html { width: 90%; }
+.skill-level.js { width: 75%; }
+.skill-level.react { width: 70%; }
+.skill-level.node { width: 65%; }
+.skill-level.python { width: 70%; }
+.skill-level.git { width: 80%; }
+.skill-level.c { width: 60%; }
+
+/* Animation */
+@keyframes fillBar {
+    from {
+        width: 0;
+    }
+}
+/* @media (max-width: 1615px) {
+    *{
+        background-color: #00897b;
+    }
+    .sidebar{
+        transform: translate(-443px,0px);
+        position: absolute;
+    }
+    
+} */
+
+/* Layout */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    /* background-color: rgb(144, 175, 165); */
+    padding: 30px;
+}
+dev
+/* Main content */
+.main {
+    flex: 1;
+    padding: 40px;
+}
+.sidebarGo{
+    transform: translate(-443px,0px);
+    position: absolute;
+
+}
+.hamburger{
+    position: absolute;
+    cursor: pointer;
+    top: 10px;
+    left: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.close{
+    margin-left: 200px;
+    margin-top: 10px;
+
+}
+@media (max-width: 768px) {
+
+    /* Hide sidebar completely */
+    .sidebar {
+        display: none;
+    }
+    .devPic{
+        display: none;
+    }
+
+    /* Main takes full width */
+    .main {
+        width: 100%;
+        padding: 20px;
+    }
+}
+.contactform{
+    height: auto;
+    text-align: center;
+}
+
+
+
+
